@@ -95,7 +95,9 @@ Skills should encode practitioner judgment, not generic prompts. If you have an 
 
 ## Author
 
-Built by [Eli Jean Gilles](https://www.linkedin.com/in/eli-jean-gilles/). Nine years in revenue operations across SaaS, life sciences, and ad-tech. Currently Senior Sales Operations Manager at Zynga (Take-Two Interactive). Salesforce Certified Administrator. Nine Anthropic AI certifications including [MCP Advanced Topics](https://docs.claude.com/en/docs/mcp) and [Introduction to Agent Skills](https://www.anthropic.com/news/skills).
+Built by [Eli Jean Gilles](https://www.linkedin.com/in/eli-jean-gilles/). Nine years in revenue operations across SaaS, life sciences, and ad-tech. Salesforce Certified Administrator. Nine Anthropic AI certifications including [MCP Advanced Topics](https://docs.claude.com/en/docs/mcp) and [Introduction to Agent Skills](https://www.anthropic.com/news/skills).
+
+Personal project. Synthetic data only.
 
 ## License
 
